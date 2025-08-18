@@ -6,7 +6,7 @@ const TopBar = () => {
     <div className="top-bar">
         <div className="row align-items-center">
           <div className="col-md-6">
-            <div className="contact-info">
+            <div className="top-bar-contact-info">
               <span className="contact-item">
                 <Dot size={40} className="contact-icon" />
                 768 Tacoma Park, Green Ave, USA
