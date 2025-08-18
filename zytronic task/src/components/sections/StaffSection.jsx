@@ -1,5 +1,14 @@
 import React from 'react';
 import { Plus } from 'lucide-react';
+import beach from '../../assets/svgs/beach.png';
+import flight from '../../assets/svgs/flight.png';
+import island from '../../assets/svgs/island.png';
+import sea from '../../assets/svgs/sea.svg';
+import sunset from '../../assets/svgs/sunset.svg';
+import island2 from '../../assets/svgs/island2.svg';
+
+
+
 
 const StaffCard = ({ image, name, role, delay }) => {
   return (
@@ -65,22 +74,22 @@ const StaffSection = () => {
         <div className="container text-center">
           <div className="travel-icons">
             <div className="travel-icon">
-              <img src="/src/assets/svgs/noun-sunset-7929528.svg" alt="Sunset" />
+              <img src={sunset} alt="Sunset" />
             </div>
             <div className="travel-icon">
-              <img src="/src/assets/svgs/island(1).png" alt="Island" />
+              <img src={island2} alt="Island" />
             </div>
             <div className="travel-icon">
-              <img src="/src/assets/svgs/beach_10863743.png" alt="Beach" />
+              <img src={beach} alt="Beach" />
             </div>
             <div className="travel-icon">
-              <img src="/src/assets/svgs/flight_18215736.png" alt="Flight" />
+              <img src={flight} alt="Flight" />
             </div>
             <div className="travel-icon">
-              <img src="/src/assets/svgs/noun-island-18162.svg" alt="Island" />
+              <img src={island} alt="Island" />
             </div>
             <div className="travel-icon">
-              <img src="/src/assets/svgs/noun-sea-hotel-4849870.svg" alt="Sea Hotel" />
+              <img src={sea} alt="Sea Hotel" />
             </div>
           </div>
         </div>

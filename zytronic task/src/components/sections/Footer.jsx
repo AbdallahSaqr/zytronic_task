@@ -46,7 +46,7 @@ const Footer = () => {
             </div>
 
             {/* Contact Information */}
-            <div className="footer-column me-5">
+            <div className="footer-column">
               <h4 className="footer-heading">CONTACT</h4>
               <div className="contact-info">
                 <p>7631 Sabina Park, TIS Devon Iible, Louisiana, USA</p>
