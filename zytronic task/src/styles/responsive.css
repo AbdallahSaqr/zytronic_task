@@ -1,0 +1,98 @@
+/* Responsive Design System */
+
+/* Breakpoints */
+:root {
+  --breakpoint-xs: 0;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-xxl: 1400px;
+}
+
+/* Mobile First - Base styles for mobile */
+@media (max-width: 575.98px) {
+  /* Typography */
+  h1 { font-size: 2rem !important; }
+  h2 { font-size: 1.75rem !important; }
+  h3 { font-size: 1.5rem !important; }
+  h4 { font-size: 1.25rem !important; }
+  
+  /* Spacing */
+  .container { padding: 0 15px; }
+  .section { padding: 40px 0; }
+  
+  /* Navigation */
+  .navbar-nav { 
+    flex-direction: column !important;
+    gap: 15px !important;
+  }
+  
+  /* Grid adjustments */
+  .instagram-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+  
+  .instagram-item { height: 150px !important; }
+  
+  /* Footer */
+  .footer-content {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+  }
+  
+  /* Newsletter */
+  .newsletter-container {
+    width: 100% !important;
+    padding: 25px !important;
+  }
+}
+
+/* Small devices (landscape phones) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .instagram-grid { grid-template-columns: repeat(3, 1fr) !important; }
+  .footer-content { grid-template-columns: repeat(2, 1fr) !important; }
+}
+
+/* Medium devices (tablets) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .instagram-grid { grid-template-columns: repeat(4, 1fr) !important; }
+  .footer-content { grid-template-columns: repeat(2, 1fr) !important; }
+  
+  /* Navigation adjustments */
+  .navbar-nav { gap: 20px !important; }
+}
+
+/* Large devices (desktops) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .instagram-grid { grid-template-columns: repeat(5, 1fr) !important; }
+  .footer-content { grid-template-columns: repeat(4, 1fr) !important; }
+}
+
+/* Extra large devices (large desktops) */
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; }
+}
+
+/* Ultra wide screens */
+@media (min-width: 1400px) {
+  .container { max-width: 1320px; }
+}
+
+/* Landscape orientation adjustments */
+@media (orientation: landscape) and (max-height: 500px) {
+  .section { padding: 30px 0; }
+  .hero-section { min-height: 60vh; }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .logo-icon { font-size: 1.8rem; }
+}
+
+/* Print styles */
+@media print {
+  .top-bar, .footer-bottom, .social-links { display: none !important; }
+  .section { page-break-inside: avoid; }
+}

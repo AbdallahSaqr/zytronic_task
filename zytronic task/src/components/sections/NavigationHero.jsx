@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Search, Sun, Moon, ArrowUpRight } from 'lucide-react';
-import logo from '../assets/logo.png';
+import logo from '../../assets/logo.png';
 
 const NavigationHero = ({ isDarkMode, toggleTheme, isScrolled }) => {
   const [activeDropdown, setActiveDropdown] = useState(null);

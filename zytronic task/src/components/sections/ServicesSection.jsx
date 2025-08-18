@@ -1,7 +1,7 @@
 import React from 'react';
 import { Dumbbell, Bath, Waves, Sparkles } from 'lucide-react';
-import GymStyleCard from './GymStyleCard';
-import RegularCard from './RegularCard';
+import GymStyleCard from '../common/GymStyleCard';
+import RegularCard from '../common/RegularCard';
 
 const ServicesSection = () => {
   const services = [

@@ -4,6 +4,8 @@ import App from './App.jsx'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import 'bootstrap-icons/font/bootstrap-icons.css'
 import './index.css'
+import './styles/responsive.css';
+import './styles/animations.css';
 
 // Preload the Cinzel font for better performance
 const link = document.createElement('link');

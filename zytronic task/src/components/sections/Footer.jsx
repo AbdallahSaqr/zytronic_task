@@ -1,6 +1,6 @@
 import React from 'react';
 import { Facebook, Twitter, Linkedin, Instagram, Send } from 'lucide-react';
-import logo_white from '../assets/logo_white.png';
+import logo_white from '../../assets/logo_white.png';
 
 const Footer = () => {
   return (

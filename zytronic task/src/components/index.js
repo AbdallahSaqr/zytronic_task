@@ -1,18 +1,5 @@
-export { default as TopBar } from './TopBar';
-export { default as NavigationHero } from './NavigationHero';
-export { default as AboutSection } from './AboutSection';
-export { default as RibbonSection } from './RibbonSection';
-export { default as RoomsSection } from './RoomsSection';
-export { default as ServicesSection } from './ServicesSection';
-export { default as ExperienceStamp } from './ExperienceStamp';
-export { default as SquareDotBall } from './SquaredotsRing';
-export { default as GymStyleCard } from './GymStyleCard';
-export { default as RegularCard } from './RegularCard';
-export { default as VideoSection } from './VideoSection';
-export { default as FoodDrinkSection } from './FoodDrinkSection';
-export { default as DiscountSection } from './DiscountSection';
-export { default as TestimonialSection } from './TestimonialSection';
-export { default as StaffSection } from './StaffSection';
-export { default as BlogSection } from './BlogSection';
-export { default as InstagramSection } from './InstagramSection';
-export { default as Footer } from './Footer';
+// Section Components (including layout sections)
+export * from './sections';
+
+// Common Components
+export * from './common';

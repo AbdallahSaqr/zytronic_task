@@ -1,7 +1,7 @@
 import React from 'react';
 import { CircleCheckBig } from 'lucide-react';
-import SquareDotBall from './SquaredotsRing';
-import ExperienceStamp from './ExperienceStamp';
+import SquareDotBall from '../common/SquaredotsRing';
+import ExperienceStamp from '../common/ExperienceStamp';
 
 const AboutSection = () => {
   return (
